@@ -1,0 +1,9 @@
+{
+  "name": "CANBY FASHION",
+  "short_name": "CANBY FASHION",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "orientation": "portrait"
+}
