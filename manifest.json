@@ -1,9 +1,28 @@
 {
-  "name": "CANBY FASHION",
-  "short_name": "CANBY FASHION",
-  "start_url": "./index.html",
+  "name": "CANBYFASHION",
+  "short_name": "CANBYFASHION",
+  "start_url": "https://canbyfashioncom-bit.github.io/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#ffffff",
-  "orientation": "portrait"
+  "theme_color": "#72d4c4",
+  "icons": [
+    {
+      "src": "data:[omitted-by-pwabuilder]",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "data:[omitted-by-pwabuilder]",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "scope": "/CANBYFASHION/",
+  "id": "Com.canbyfshion.seller",
+  "description": "CANBYFASHION Seller and GST Panel",
+  "orientation": "portrait",
+  "categories": [
+    "business",
+    "fashion"
+  ]
 }
